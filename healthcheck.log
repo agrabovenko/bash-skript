@@ -1,0 +1,20 @@
+ 19:14:56 up  3:32,  1 user,  load average: 0.00, 0.00, 0.00
+%Cpu(s):  0.0 us,  0.8 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+               total        used        free      shared  buff/cache   available
+Mem:         8076500      531356     7426820        3588      275660     7545144
+Swap:        2097152           0     2097152
+
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+agrab       1212  0.0  0.0   6204  5376 pts/2    Ss   18:33   0:00 -bash
+agrab       1211  0.0  0.0   3020  1920 ?        Ss   18:33   0:00 ./wslconnect wsl -F -p 127.0.0.1:22003
+root           1  0.0  0.1  21776 12384 ?        Ss   15:42   0:01 /sbin/init
+root          43  0.0  0.2  66824 17212 ?        S<s  15:42   0:00 /usr/lib/systemd/systemd-journald
+root         181  0.0  0.1 1756096 13696 ?       Ssl  15:42   0:00 /usr/libexec/wsl-pro-service -vv
+
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN     
+tcp        0      0 10.255.255.254:53       0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.1:6010          0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.54:53           0.0.0.0:*               LISTEN     
